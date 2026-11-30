@@ -1,4 +1,3 @@
-
 ---
 name: Engineering Task
 about: Implement a feature or engineering improvement
