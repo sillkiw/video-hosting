@@ -26,7 +26,7 @@ services:
       postgres:
         condition: service_healthy
     environment:
-      SERVER_ADDR: ${SERVER_ADDR}
+      SERVER_ADDR: ":${SERVER_PORT}"
       APP_ENV: ${APP_ENV}
       DB_HOST: ${DB_HOST}
       DB_PORT: ${DB_PORT}
@@ -42,7 +42,7 @@ services:
       - ./backend/configs:/app/configs:ro
       - videos_data:/data/videos
     ports:
-      - "127.0.0.1${SERVER_ADDR}${SERVER_ADDR}"
+      - "127.0.0.1:${BACKEND_HOST_PORT}:${SERVER_PORT}"
 
 secrets:
   postgres_password:
