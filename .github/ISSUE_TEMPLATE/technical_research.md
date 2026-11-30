@@ -1,4 +1,3 @@
-
 ---
 name: Technical Research
 about: Investigate technologies or architectural approaches
